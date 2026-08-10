@@ -9,6 +9,7 @@
 ## 📸 Executive Overview & Interface Showcase
 
 ![ArchSynth AI Dashboard](./docs/screenshots/dashboard-preview.png)
+![Cloud Cost Calculator](./docs/screenshots/cost-calculator.png)
 
 **ArchSynth AI** transforms static Business Requirement Documents (BRDs) into actionable, cloud-native technical blueprints in seconds. 
 
